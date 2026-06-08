@@ -1,0 +1,47 @@
+# 本地配置（包含 SDK 路径，不应提交）
+local.properties
+
+# 本地 JDK（不应提交到仓库）
+jdk17/
+
+# Gradle 构建产物
+.gradle/
+build/
+**/build/
+
+# Android Studio / IntelliJ IDEA
+.idea/
+*.iml
+*.ipr
+*.iws
+.navigation/
+captures/
+*.hprof
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+desktop.ini
+
+# 签名文件（安全起见不提交）
+*.jks
+*.keystore
+
+# 输出 APK / AAB（如不需要版本追踪）
+*.apk
+*.aab
+
+# 依赖缓存（由 Gradle 自动下载）
+.gradle/
+
+# NDK / CMake 中间产物
+.externalNativeBuild/
+.cxx/
+
+# Lint 报告
+lint/
+
+# 测试结果
+test-results/

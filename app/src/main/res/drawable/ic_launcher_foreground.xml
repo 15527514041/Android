@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- 熊宝脑袋 -->
+    <path
+        android:fillColor="#C4875D"
+        android:pathData="M54,30 C40,30 30,40 30,52 C30,66 40,76 54,76 C68,76 78,66 78,52 C78,40 68,30 54,30Z" />
+
+    <!-- 左耳 -->
+    <path
+        android:fillColor="#C4875D"
+        android:pathData="M34,38 C28,32 24,36 26,42 C28,46 32,47 34,44Z" />
+
+    <!-- 右耳 -->
+    <path
+        android:fillColor="#C4875D"
+        android:pathData="M74,38 C80,32 84,36 82,42 C80,46 76,47 74,44Z" />
+
+    <!-- 面部白色区域 -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M40,48 C40,48 54,44 68,48 C72,52 72,62 68,66 C62,70 46,70 40,66 C36,62 36,52 40,48Z" />
+
+    <!-- 左眼 -->
+    <path
+        android:fillColor="#4A3728"
+        android:pathData="M44,52 C44,50 48,50 48,52 C48,54 44,54 44,52Z" />
+
+    <!-- 右眼 -->
+    <path
+        android:fillColor="#4A3728"
+        android:pathData="M60,52 C60,50 64,50 64,52 C64,54 60,54 60,52Z" />
+
+    <!-- 鼻子 -->
+    <path
+        android:fillColor="#4A3728"
+        android:pathData="M53,58 C53,57 55,57 55,58 C55,60 53,60 53,58Z" />
+
+    <!-- 微笑 -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#4A3728"
+        android:strokeWidth="1.5"
+        android:pathData="M48,63 C50,66 58,66 60,63" />
+</vector>

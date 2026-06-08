@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="brown">#C4875D</color>
+    <color name="honey">#F5A623</color>
+    <color name="cream_white">#FFF8F0</color>
+    <color name="dark_brown">#4A3728</color>
+    <color name="success">#6BAF7B</color>
+    <color name="warning">#E8816E</color>
+    <color name="dark_bg">#1A1625</color>
+</resources>
